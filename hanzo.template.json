@@ -1,0 +1,16 @@
+{
+  "seed": "mcphun",
+  "name": "Melissa McPhun",
+  "slug": "mcphun",
+  "framework": "React 19 + Vite + TS",
+  "category": "Personal & Educator Site",
+  "repo": "https://github.com/hanzo-community/mcphun",
+  "commands": {
+    "install": "pnpm install",
+    "dev": "pnpm dev",
+    "build": "pnpm build"
+  },
+  "platform": {
+    "outDir": "dist"
+  }
+}

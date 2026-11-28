@@ -1,0 +1,16 @@
+// Charts and analytics controls: hairline, ink-only, theme-aware through CSS variables, every one with a hover layer,
+// a keyboard path and a table twin for screen readers.
+export * from './core'
+export { LineChart, type LineChartProps, type LineSeries } from './LineChart'
+export { BarChart, StackedBars, type BarChartProps, type BarSeries } from './BarChart'
+export { BarList, type BarListItem } from './BarList'
+export { KpiTile, Change, MiniTrend, changeOf, type ChangeMode } from './KpiTile'
+export { Funnel, type FunnelStep } from './Funnel'
+export { CohortGrid, type CohortRow } from './CohortGrid'
+export { PathsFlow, type PathNode, type PathLink } from './PathsFlow'
+export { IntervalPlot, type IntervalRow } from './IntervalPlot'
+export { Legend, type LegendItem } from './Legend'
+export { Popover } from './Popover'
+export { DateRangePicker, presetRange, isoDay, dayMs, shortDate, spanText, daysIn, type DateRange, type RangePreset } from './DateRangePicker'
+export { FilterChips, filterText, type Filter, type FilterProperty } from './FilterChips'
+export { CommandPalette, type Command } from './CommandPalette'
